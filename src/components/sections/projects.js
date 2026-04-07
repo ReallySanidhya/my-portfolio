@@ -166,6 +166,7 @@ const StyledProject = styled.li`
 `;
 
 const Projects = () => {
+  /*
   const data = useStaticQuery(graphql`
     query {
       projects: allMarkdownRemark(
@@ -189,88 +190,88 @@ const Projects = () => {
       }
     }
   `);
+ */
+  // const [showMore, setShowMore] = useState(false);
+  // const revealTitle = useRef(null);
+  // const revealArchiveLink = useRef(null);
+  // const revealProjects = useRef([]);
+  // const prefersReducedMotion = usePrefersReducedMotion();
 
-  const [showMore, setShowMore] = useState(false);
-  const revealTitle = useRef(null);
-  const revealArchiveLink = useRef(null);
-  const revealProjects = useRef([]);
-  const prefersReducedMotion = usePrefersReducedMotion();
+  // useEffect(() => {
+  //   if (prefersReducedMotion) {
+  //     return;
+  //   }
 
-  useEffect(() => {
-    if (prefersReducedMotion) {
-      return;
-    }
+  //   sr.reveal(revealTitle.current, srConfig());
+  //   sr.reveal(revealArchiveLink.current, srConfig());
+  //   revealProjects.current.forEach((ref, i) => sr.reveal(ref, srConfig(i * 100)));
+  // }, []);
 
-    sr.reveal(revealTitle.current, srConfig());
-    sr.reveal(revealArchiveLink.current, srConfig());
-    revealProjects.current.forEach((ref, i) => sr.reveal(ref, srConfig(i * 100)));
-  }, []);
+  // const GRID_LIMIT = 6;
+  // const projects = data.projects.edges.filter(({ node }) => node);
+  // const firstSix = projects.slice(0, GRID_LIMIT);
+  // const projectsToShow = showMore ? projects : firstSix;
 
-  const GRID_LIMIT = 6;
-  const projects = data.projects.edges.filter(({ node }) => node);
-  const firstSix = projects.slice(0, GRID_LIMIT);
-  const projectsToShow = showMore ? projects : firstSix;
+  // const projectInner = node => {
+  //   const { frontmatter, html } = node;
+  //   const { github, external, title, tech } = frontmatter;
 
-  const projectInner = node => {
-    const { frontmatter, html } = node;
-    const { github, external, title, tech } = frontmatter;
+  //   return (
+  //     <div className="project-inner">
+  //       <header>
+  //         <div className="project-top">
+  //           <div className="folder">
+  //             <Icon name="Folder" />
+  //           </div>
+  //           <div className="project-links">
+  //             {github && (
+  //               <a href={github} aria-label="GitHub Link" target="_blank" rel="noreferrer">
+  //                 <Icon name="GitHub" />
+  //               </a>
+  //             )}
+  //             {external && (
+  //               <a
+  //                 href={external}
+  //                 aria-label="External Link"
+  //                 className="external"
+  //                 target="_blank"
+  //                 rel="noreferrer">
+  //                 <Icon name="External" />
+  //               </a>
+  //             )}
+  //           </div>
+  //         </div>
 
-    return (
-      <div className="project-inner">
-        <header>
-          <div className="project-top">
-            <div className="folder">
-              <Icon name="Folder" />
-            </div>
-            <div className="project-links">
-              {github && (
-                <a href={github} aria-label="GitHub Link" target="_blank" rel="noreferrer">
-                  <Icon name="GitHub" />
-                </a>
-              )}
-              {external && (
-                <a
-                  href={external}
-                  aria-label="External Link"
-                  className="external"
-                  target="_blank"
-                  rel="noreferrer">
-                  <Icon name="External" />
-                </a>
-              )}
-            </div>
-          </div>
+  //         <h3 className="project-title">
+  //           <a href={external} target="_blank" rel="noreferrer">
+  //             {title}
+  //           </a>
+  //         </h3>
 
-          <h3 className="project-title">
-            <a href={external} target="_blank" rel="noreferrer">
-              {title}
-            </a>
-          </h3>
+  //         <div className="project-description" dangerouslySetInnerHTML={{ __html: html }} />
+  //       </header>
 
-          <div className="project-description" dangerouslySetInnerHTML={{ __html: html }} />
-        </header>
-
-        <footer>
-          {tech && (
-            <ul className="project-tech-list">
-              {tech.map((tech, i) => (
-                <li key={i}>{tech}</li>
-              ))}
-            </ul>
-          )}
-        </footer>
-      </div>
-    );
-  };
+  //       <footer>
+  //         {tech && (
+  //           <ul className="project-tech-list">
+  //             {tech.map((tech, i) => (
+  //               <li key={i}>{tech}</li>
+  //             ))}
+  //           </ul>
+  //         )}
+  //       </footer>
+  //     </div>
+  //   );
+  // };
 
   return (
     <StyledProjectsSection>
-      <h2 ref={revealTitle}>Other Noteworthy Projects</h2>
+     {/* <h2 ref={revealTitle}>Other Noteworthy Projects</h2> */}
 
       {/* <Link className="inline-link archive-link" to="/archive" ref={revealArchiveLink}>
         view the archive
       </Link> */}
-
+     {/*
       <ul className="projects-grid">
         {prefersReducedMotion ? (
           <>
@@ -301,10 +302,12 @@ const Projects = () => {
           </TransitionGroup>
         )}
       </ul>
-
+      */}
+      {/*
       <button className="more-button" onClick={() => setShowMore(!showMore)}>
         Show {showMore ? 'Less' : 'More'}
       </button>
+      */}
     </StyledProjectsSection>
   );
 };

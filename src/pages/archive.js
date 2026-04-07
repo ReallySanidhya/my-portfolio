@@ -163,7 +163,7 @@ const ArchivePage = ({ location, data }) => {
                 <th>Year</th>
                 <th>Title</th>
                 <th className="hide-on-mobile">Made at</th>
-                <th className="hide-on-mobile">Built with</th>
+                {/* <th className="hide-on-mobile">Built with</th> */}
                 <th>Link</th>
               </tr>
             </thead>
@@ -172,14 +172,15 @@ const ArchivePage = ({ location, data }) => {
                 projects.map(({ node }, i) => {
                   const {
                     date,
-                    github,
-                    external,
-                    ios,
-                    android,
                     title,
-                    tech,
                     company,
+                    // tech,
+                    //ios,
+                   // android,
+                    // github,
+                    // external,
                   } = node.frontmatter;
+
                   return (
                     <tr key={i} ref={el => (revealProjects.current[i] = el)}>
                       <td className="overline year">{`${new Date(date).getFullYear()}`}</td>
@@ -190,19 +191,24 @@ const ArchivePage = ({ location, data }) => {
                         {company ? <span>{company}</span> : <span>—</span>}
                       </td>
 
+                      {/* 
                       <td className="tech hide-on-mobile">
                         {tech?.length > 0 &&
                           tech.map((item, i) => (
                             <span key={i}>
                               {item}
                               {''}
-                              {i !== tech.length - 1 && <span className="separator">&middot;</span>}
+                              {i !== tech.length - 1 && (
+                                <span className="separator">&middot;</span>
+                              )}
                             </span>
                           ))}
                       </td>
+                      */}
 
                       <td className="links">
                         <div>
+                          {/* 
                           {external && (
                             <a href={external} aria-label="External Link">
                               <Icon name="External" />
@@ -213,6 +219,8 @@ const ArchivePage = ({ location, data }) => {
                               <Icon name="GitHub" />
                             </a>
                           )}
+                          */}
+                          {/*}
                           {ios && (
                             <a href={ios} aria-label="Apple App Store Link">
                               <Icon name="AppStore" />
@@ -223,6 +231,7 @@ const ArchivePage = ({ location, data }) => {
                               <Icon name="PlayStore" />
                             </a>
                           )}
+                          */}
                         </div>
                       </td>
                     </tr>
@@ -235,6 +244,7 @@ const ArchivePage = ({ location, data }) => {
     </Layout>
   );
 };
+
 ArchivePage.propTypes = {
   location: PropTypes.object.isRequired,
   data: PropTypes.object.isRequired,
@@ -253,10 +263,12 @@ export const pageQuery = graphql`
           frontmatter {
             date
             title
-            tech
-            github
-            external
             company
+            # tech
+            # github
+            # external
+            #ios
+            #android
           }
           html
         }

@@ -2,10 +2,10 @@ const config = require('./src/config');
 
 module.exports = {
   siteMetadata: {
-    title: 'Riya Raj',
+    title: 'Sanidhya',
     description:
-      'Riya Raj is a software engineer currently working at JPMC.',
-    siteUrl: 'https://RiyaRaj.com', // No trailing slash allowed!
+      'Sanidhya is a software engineer currently studying at USC.',
+    siteUrl: 'https://sanidhya.dev', // No trailing slash allowed!
     image: '/og.png', // Path to your image you placed in the 'static' folder
     twitterUsername: '',
   },

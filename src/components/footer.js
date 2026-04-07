@@ -105,8 +105,8 @@ const Footer = () => {
       </StyledSocialLinks>
 
       <StyledCredit tabindex="-1">
-        <a href="https://github.com/riya1606">
-          <div>Created by Riya Raj @ 2024</div>
+        <a href="https://github.com/ReallySanidhya">
+          <div>Created by Sanidhya</div>
 
           {githubInfo.stars && githubInfo.forks && (
             <div className="github-stats">

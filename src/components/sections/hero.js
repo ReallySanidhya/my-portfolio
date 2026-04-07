@@ -59,16 +59,14 @@ const Hero = () => {
     return () => clearTimeout(timeout);
   }, []);
 
-  const one = <h1>Hi, my name is</h1>;
-  const two = <h2 className="big-heading">Riya Raj.</h2>;
-  const three = <h3 className="big-heading">I create a more inclusive world through technology</h3>;
+  const one = <h1> <b>Hi, I am</b> </h1>;
+  const two = <h2 className="big-heading">Sanidhya.</h2>;
+  const three = <h4 >A Full Stack Software Engineer with a strong focus on creating innovative and efficient solutions</h4>;
   const four = (
     <>
       <p>
-      As a Software Engineer deeply passionate about <b>Natural Language Processing</b>, 
-      I specialize in developing digital solutions that seamlessly integrate technology and innovation. 
-      With a commitment to pushing boundaries, my experience contributes to transformative solutions in 
-      the ever-evolving tech landscape.
+       I am a Computer Science graduate student at the University of Southern California with over two years of experience as a Software Developer, specializing in Salesforce development, debugging, and quality assurance.<br/> I have Strong foundation in programming (Python, C++, Java) and full-stack technologies, with hands-on experience in machine learning, data analytics, and cloud platforms. 
+       <br/>Have proven ability to work in Agile environments, automate testing processes, and improve system reliability through data-driven solutions. <br/>Experienced in building scalable applications, developing AI-based systems, and optimizing workflows.
       </p>
     </>
   );

@@ -1,14 +1,14 @@
 module.exports = {
-  email: 'riyaraj1606@gmail.com',
+  email: 'reallysanidhya@gmail.com',
 
   socialMedia: [
     {
       name: 'GitHub',
-      url: 'https://github.com/riya1606',
+      url: 'https://github.com/ReallySanidhya',
     },
     {
       name: 'Linkedin',
-      url: 'https://www.linkedin.com/in/riya-raj1606/',
+      url: 'https://www.linkedin.com/in/ssanidhy/',
     }
   ],
 

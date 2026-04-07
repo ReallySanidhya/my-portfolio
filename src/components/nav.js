@@ -17,7 +17,7 @@ const StyledHeader = styled.header`
   padding: 0px 50px;
   width: 100%;
   height: var(--nav-height);
-  background-color: rgba(10, 25, 47, 0.85);
+  
   filter: none !important;
   pointer-events: auto !important;
   user-select: auto !important;
@@ -57,7 +57,8 @@ const StyledNav = styled.nav`
   ${({ theme }) => theme.mixins.flexBetween};
   position: relative;
   width: 100%;
-  color: var(--lightest-slate);
+  color: #ffffff;
+  color: #ffffff;
   font-family: var(--font-mono);
   counter-reset: item 0;
   z-index: 12;
@@ -206,7 +207,7 @@ const Nav = ({ isHome }) => {
   );
 
   const ResumeLink = (
-    <a className="resume-button" href="/resume.pdf" target="_blank" rel="noopener noreferrer">
+    <a className="resume-button" href="/MyResume.pages.pdf" target="_blank" rel="noopener noreferrer">
       Resume
     </a>
   );
